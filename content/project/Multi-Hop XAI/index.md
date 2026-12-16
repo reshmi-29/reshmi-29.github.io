@@ -17,7 +17,7 @@ tags:
 
 Designed a four-layer conceptual framework for multi-hop explainable AI in clinical decision support and implemented it as System C — a 3-hop reasoning pipeline for identification, confirmation, and management.
 
-The system was verified against a guideline knowledge base spanning six clinical conditions, achieving 91% guideline-consistency verification, 100% rejection of out-of-scope cases, and 100% discrimination on a controlled ground-truth test across 56 real clinical notes. Its reliability was also validated through a 36-rater human evaluation focused on clarity and trust.
+The system was checked against a guideline knowledge base covering six clinical conditions. On a 56-case evaluation set (53 in-scope notes and 3 out-of-scope controls), it rejected 100% of out-of-scope cases (9 of 9 hops). When the condition was routed correctly, 91% of hops were verifiable, and 81% end-to-end, because routing was correct in 83% of cases. On 100 hand-built claims with known answers, the verifier judged 99 correctly. A 36-rater human evaluation (12 clinicians or clinical students, 24 non-clinicians) rated clarity 3.62/5 and trust 3.65/5.
 
 ## Tools
 

@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>IoT | Nahida Akther Reshmi</title>
+    <link>http://localhost:1314/tags/iot/</link>
+      <atom:link href="http://localhost:1314/tags/iot/index.xml" rel="self" type="application/rss+xml" />
+    <description>IoT</description>
+    <generator>Hugo Blox Builder (https://hugoblox.com)</generator><language>en-us</language><lastBuildDate>Thu, 20 Aug 2026 00:00:00 +0000</lastBuildDate>
+    <image>
+      <url>http://localhost:1314/media/icon_hu7729264130191091259.png</url>
+      <title>IoT</title>
+      <link>http://localhost:1314/tags/iot/</link>
+    </image>
+    
+    <item>
+      <title>BeyondFall</title>
+      <link>http://localhost:1314/project/beyondfall/</link>
+      <pubDate>Thu, 20 Aug 2026 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1314/project/beyondfall/</guid>
+      <description>&lt;h2 id=&#34;overview&#34;&gt;Overview&lt;/h2&gt;
+&lt;p&gt;Team project for the final-year IoT course at Jahangirnagar University. Built a low-cost wearable that detects falls in people with BPPV, a common inner-ear condition that causes sudden vertigo. Most fall detectors only report a fall after it happens. BeyondFall adds a pre-fall warning state, classifies the likely cause of a fall, and alerts a caregiver.&lt;/p&gt;
+&lt;p&gt;The system has three layers. An ESP32 with a 9-axis IMU reads motion at 100 Hz and runs the detection on the device, so safety decisions do not need the internet. A Firebase cloud layer stores live data and episode logs. An Android app (Kotlin, Jetpack Compose) shows live status, fall history, and an Epley maneuver guide, and lets the caregiver call with one tap.&lt;/p&gt;
+&lt;p&gt;In controlled scripted tests (20 episodes), the system classified free falls and generic falls correctly 5 out of 5 times, BPPV-type falls 4 out of 5, and orthostatic falls 3 out of 5. On-device detection took under 50 ms, and a full caregiver alert took about 1.5 seconds. The prototype costs about USD 11.&lt;/p&gt;
+&lt;h2 id=&#34;tools&#34;&gt;Tools&lt;/h2&gt;
+&lt;p&gt;ESP32, MPU-9250 IMU, Madgwick sensor fusion, Firebase, Kotlin, Jetpack Compose&lt;/p&gt;
+&lt;h2 id=&#34;project-link&#34;&gt;Project Link&lt;/h2&gt;
+&lt;p&gt;&lt;a href=&#34;http://localhost:1314/uploads/BeyondFall.pdf&#34;&gt;Presentation Slides&lt;/a&gt;&lt;/p&gt;
+</description>
+    </item>
+    
+  </channel>
+</rss>
